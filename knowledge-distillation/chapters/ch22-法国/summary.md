@@ -1,0 +1,13 @@
+# 第22章 法国 · compact-v4 处理摘要
+
+- doc_id：`2026-margolin-world-design-history-v2-ch22`
+- 来源：马格林《世界设计史》第二卷第22章「法国（1918—1939）」，L1–L723
+- 处理范围：`full.md` 全文 + 21 个图版文件目视核读
+- 覆盖：362 个 source block，L1–L723 无缺口；unread = 0
+- 候选：20 个 KU（approved）、18 条关系（approved）、20 个 claim（deferred）
+- 类型覆盖：civilization、political_entity、building、institution、family、archive、publication、culture、term、concept、procedure、work、place、person、event（15 类全部出现）
+- 写回：20 张 KU 卡；18 条显式关系进入 frontmatter；claim 等待 verify 两阶段
+- 层级：新增 D23「法国装饰艺术与现代主义」及 3 个 Theme、3 个 Topic，20 KU 完成挂载
+- 未做 Wikipedia/Wikidata 外部验证；`evidence_status: source_backed`
+- 行号说明：第二卷全书行号未映射，卡片与证据使用章节行号
+- OCR 问题：页码与 running header 插入正文、专名与标点错误；正文改写，不整段复用 OCR 原句

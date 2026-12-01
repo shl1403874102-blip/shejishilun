@@ -1,0 +1,90 @@
+---
+title: 《圣春》杂志（Ver Sacrum）
+name_en: Ver Sacrum
+title_original: Ver Sacrum
+title_original_language: la
+title_zh: 圣春
+type: publication
+sub_type: periodical
+tags:
+- 维也纳
+- 分离派
+- '1898'
+sources:
+- citation: 马格林（Victor Margolin）：《世界设计史》第12章“新艺术和装饰的冲动”，中译本，江苏凤凰美术出版社（出版年未核），L813–L823（原书 L8153–L8163）。
+  location: 第12章 新艺术和装饰的冲动，L813–L823
+  evidence_ref:
+    doc_id: 2026-margolin-world-design-history-ch12
+    source_file: 02-sources/2026-margolin-world-design-history-ch12/full.md
+    chapter_id: ch12
+    chunk_id: null
+    source_span: L813–L823
+created: '2026-11-29'
+updated: '2026-11-29'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: D13
+primary_theme: D13.1
+role_in_theme: source_publication
+topic_memberships:
+- topic: topics/d13-1-1-theory-terms-and-transnational-reception.md
+  role: source_publication
+  primary: true
+  scope_note: 作为维也纳分离派的机关刊物。
+hierarchy_scope_note: Domain world-design-history；Dimension D13；Theme D13.1；Topic topics/d13-1-1-theory-terms-and-transnational-reception.md；层级为 pilot，后续批次可调整。
+relations:
+- relation_type: member_of
+  target: ../events/vienna-secession-founding-1897.md
+  target_type: event
+  note: 《圣春》是维也纳分离派机关杂志。
+  evidence: 《圣春》...试图推广“分离派”的理想和计划
+  evidence_ref: L813–L823
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+weak_associations: []
+---
+
+## 描述
+
+《圣春》是维也纳分离派1898–1903年出版的机关杂志，以装饰性版面与海报设计著称。
+
+## 核心内容
+
+- **title_original**: Ver Sacrum
+- **author**: 维也纳分离派
+- **publication_year**: 1898年
+- **publisher**: 维也纳分离派
+- **edition**: 初版
+- **role_in_argument**: 推广分离派理想与装饰设计
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: D13
+- primary_theme: D13.1
+- topic_memberships: topics/d13-1-1-theory-terms-and-transnational-reception.md
+- role_in_theme: source_publication
+- scope_note: Domain world-design-history；Dimension D13；Theme D13.1；Topic topics/d13-1-1-theory-terms-and-transnational-reception.md；层级为 pilot，后续批次可调整。
+
+## 相关知识元
+
+- [1897年维也纳分离派成立（所属事件）](../events/vienna-secession-founding-1897.md)
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level: 未升级（仅源内证据）
+- last_verified: 2026-11-29
+- no-data / external_lookup: 未做外部核验
+- limits: 仅据《世界设计史》第12章（L813–L823）；OCR 噪声未逐字校勘；不声称外部验证。
+
+## 参考文献
+
+1. 马格林（Victor Margolin）：《世界设计史》第12章“新艺术和装饰的冲动”，中译本，江苏凤凰美术出版社（出版年未核），L813–L823（原书 L8153–L8163）。

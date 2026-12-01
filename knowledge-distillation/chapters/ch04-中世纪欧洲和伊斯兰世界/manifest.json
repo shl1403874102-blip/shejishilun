@@ -1,0 +1,109 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-margolin-world-design-history-ch04",
+  "work_id": "margolin-world-design-history",
+  "independence_group": "book_margolin-world-design-history",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/full.md",
+      "role": "primary_text",
+      "language": "zh",
+      "sha256": "sha256:28b1e34e105e7d29d2ebe1bbbd0a5ef05659b4b73328ca10a70e8c1c1a02aa29"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_10_image_7.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:100cd1b5ce2c8f9b6371bf0e1ddb4c26555b9a5c52bfbe9fdee535a5f09b2dd4"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_11_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:a2de5976f1ba0e96ed4abaa919dbf7924ffcdd3de9df952095c04b892b45908c"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_14_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:6f6cc2aae55aba6edcc00dcd88548debf545f5e7bf207cac24fbc3d48aeb8419"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_17_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:6f7a91f2bb82ffd7fd8744f9550d9ba7ceb307b53b0116cfae9088e623919e53"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_1_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:a8d1c8f6150679bb6e4e0875b1cef6f3f21c63517421a453f0f12fd182ecab4f"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_4_image_3.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:5e7ed8663a2292340176f30028e87866b2c80d2fd5b25982aaa47e243bc0b661"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_5_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:cc3922792beb7a0146e541737116ff27230618c455cd78bcc9777f048f3cb375"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_6_image_4.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:942679efd1a384ae955ee55ba6ced3d50389d659bfe748613fc28d948eefa92c"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch04/images/page_9_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:e909a5a17e4df43591e68618a6b90365f3b9b8bce3985080e1bf95ea9c1d56eb"
+    }
+  ],
+  "input_fingerprint": "sha256:6dde0405e214750e4021dcf34fe1fb44302b333fb1d505b6d4ce7a01785ce7b0",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ch04/full.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 202,
+    "source_blocks_reviewed": 202,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 403,
+    "scope_lines_reviewed": 403
+  },
+  "candidate_counts": {
+    "unit": 20,
+    "relation": 10,
+    "claim": 20,
+    "unit_approved": 20,
+    "claim_deferred": 20
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-29T01:00:00+08:00",
+    "source_version": "sha256:6dde0405e214750e4021dcf34fe1fb44302b333fb1d505b6d4ce7a01785ce7b0",
+    "omission_count": 0,
+    "acceptance_boundary": "全文 L1–L189 与图注已读，6 张图版已目视核读；OCR 噪声未逐字校勘；不含外部验证与 claim 写回。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:27647fcfbc565abdc0c735d1ff98b6bbd984eb56d378e82faa46149249af79f6",
+    "semantic-units.jsonl": "sha256:64474ce128644c0950aace22bcb70abe1f085f13c93770cf54139424690fc1c6",
+    "candidate-ledger.jsonl": "sha256:756344017d14ce7681191ceda2949a4d30eef54e0485c1f6e4863e027ddfd3c4",
+    "summary.md": "sha256:f738ffc192b4597b87256248eddd0167c5947feddb017e2fbf32f390539b8ba4"
+  }
+}

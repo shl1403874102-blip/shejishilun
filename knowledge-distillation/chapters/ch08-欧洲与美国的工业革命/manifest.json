@@ -1,0 +1,271 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-margolin-world-design-history-ch08",
+  "work_id": "margolin-world-design-history",
+  "independence_group": "book_margolin-world-design-history",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/full.md",
+      "role": "primary_text",
+      "language": "zh",
+      "sha256": "sha256:867402cf4abd4260a5e315a734f06f1538a11ba38385cc61a0df6aa9ee3183fb"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_32.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1c6bb8656bb9be57f999ed5df43b9e0f7de8341cf421b0ea365a3639c8c8be14"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_34.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:0cd4065f18fe93df07d15f41f8a85f2709e3661c333e9e7c296abc40593cdd0b"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_39.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:88ead14cc3019352b35d41a2932930d7e3ff8fbaf8aa1a664e3d29c6a97e1b3e"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_41.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:fa9a44bbffc172e6498f7d414a08ffc49a7e478d8c46d97563dd203f5e852bde"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_42.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:9e8bfab8ae016801bda1147108203e1f2963d333fe2c79aa2f4636772b432488"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_43.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:fa5e3a19b66a01a03dbba84528a32bc3807ea5dc36ca27ffac622b5072135476"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_44.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:a3216256f282d4bd43b19f208f00111d4a4a0c4320e02bc408d5acffc1cbb395"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_52.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:08dd09420d49e4e179d757181988f8d84d7468947da4b0e9c04bfbd6c14408b6"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_54.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:83dea7954ca1705d278d7474606b2cab6d2bb0688d567a621899ac95c8f712ce"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_11_image_55.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1dcbd2933b04cd25b781cb22bbcf052eb93bcbe56285282d0e04b71bbc6ea2f4"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_13_image_6.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:6cc3c5e20a60b4aa1df7ca14a50831dc4d99dd95a6b3ac7fc6dc505acce2e12a"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_14_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:aa5abd916ff4ed263f2b8c72c1c5912bd3fb7151e7ee5d4a3ef29e3e88789ec4"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_14_image_1.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:9a96665c4604d96f47d02a9d176e4236373bb7879ea0ec500f0f0dbfb50c835a"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_17_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:389372cd1be1e3f9f408e262215662023e33e3416005e0db33e4ea68b53a2d69"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_1_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1173b9ca8d9dd2d69e673120892cf58b8468e33d1711f4bcfca2d308a9f30486"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_1_image_4.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:a30fa9a1d1b69876293b8ddd9f6f98fa988f936c038b71dd7cff44ea10dcdf1a"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_20_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:60336f1d91ee33ad2813f15716e2182e49645b864266b693040712d761b25c5e"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_21_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:5d77757c6f3fe1f9de5e0032f62fbeef6d78cd69fbd19853e990dc3883da4311"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_22_image_5.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:9148d9d053749bd2a36d3f6d1ac07874a44e9c36523c1114dc16c7c944f25421"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_22_image_7.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1f86f425a3f2bbf54a945182bc8b5fd246f5e1287a6785193268ed0bc97df432"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_23_image_5.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:7ef9e2ec7dd8630950221ee32ab332f123f7d06cb2850a68eea2e5fe53fce87a"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_25_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:46ca949ed887cf3745602d6e47773670fee2606874fcadd281d7686c0fba9d73"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_25_image_10.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:a93de88803476c1af9247e0d0228488b7f10a54d12f7a3e1bf5bc608d3d94694"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_27_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:704fd36b246438aac85d4be3a30d6ac3a8048b9b772e8fd5536dec82576bb887"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_28_image_4.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:e0d314bd0154f6b3ebe7714cc5d47c9ce1f159202757725e75f76a0ecd63cfe0"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_29_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:f8839b1e7f09e71d152435b947131a9fc291b7ea1bd7f1bd801908e4a0138093"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_30_image_5.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:4085f9549df6258d2bf21b2515cacbfdbcbaabe228acfe2f2ca740aacded16b8"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_31_image_4.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:467d3931c22da168cd7900e65c170f05718805e1cfd79cafddffcb389852a2eb"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_32_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1c6a845829ff9473c14727823f197b02945df6a29afaaa8bbce309817a6c650b"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_32_image_1.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:cd0a4754136b27d754f5ddf82e0be667a1dee6d97768386f1eb60c14226fb1c3"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_33_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:8a3406161010b2d00dc0adb9dca04318cd02b52409f2446401f27ab5ab09ae1d"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_3_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:77e1d8016a009bbde1bdeb1f3dadf381f3664a0928d4e941b7ee9815b318b838"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_5_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:95d97ac3d29169aae89e5f3b3f465279c4e3e872375b94989541ed2feb340442"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_6_image_5.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:31817fd74166f7e754b1505d4a000c601f40b857e77ea6ac50fa2bd35639f5bd"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_7_image_9.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:c2a61be272272d0a7be8772ce9b444387487768c244d75b783353a0a6db9bcea"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ch08/images/page_9_image_2.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:bcf50e858ffa5baac8cbcba00473be85338468d6830b2fd92e4a8e45181a3266"
+    }
+  ],
+  "input_fingerprint": "sha256:3dd449305ed452bf40ab74f43b28f16d1189665cb9686899000094b183ad92d2",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ch08/full.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 559,
+    "source_blocks_reviewed": 559,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1117,
+    "scope_lines_reviewed": 1117
+  },
+  "candidate_counts": {
+    "unit": 20,
+    "relation": 10,
+    "claim": 20,
+    "unit_approved": 20,
+    "claim_deferred": 20
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-29T01:00:00+08:00",
+    "source_version": "sha256:3dd449305ed452bf40ab74f43b28f16d1189665cb9686899000094b183ad92d2",
+    "omission_count": 0,
+    "acceptance_boundary": "全文 L1–L189 与图注已读，6 张图版已目视核读；OCR 噪声未逐字校勘；不含外部验证与 claim 写回。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a831c9d8fa2580072f91cbe22d833a3145847579a6dad5a13de9308436bfb8a4",
+    "semantic-units.jsonl": "sha256:9d6b703dd5f0707d3b01695d4939ed5e4539be05311d19518f836232ddfc4323",
+    "candidate-ledger.jsonl": "sha256:3a9fa8c7e20a7f7b98d3d74251277ac151803db8fbfd66d7128c16c348ea3c6b",
+    "summary.md": "sha256:b68b05894cea8e07edab3dbffa6b92fc338628d78fe917a3414ddea585d753c0"
+  }
+}

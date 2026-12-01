@@ -1,0 +1,103 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-margolin-world-design-history-v2-ch30",
+  "work_id": "margolin-world-design-history",
+  "independence_group": "book_margolin-world-design-history",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/full.md",
+      "role": "primary_text",
+      "language": "zh",
+      "sha256": "sha256:b831e6a7d6d227f6963a46cd7873d8f44033c9730e8d417975add62b38bd7549"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_16_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:90451f571258ca627a94d9b4677851b4fc002f3d42ca9525da02271f4db831d9"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_19_image_9.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:4176eb2971b384635cf205d93612b677c486205a3e2958bc8f0da18c8f31a45d"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_1_image_0.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:c9e2def795fc7ae0f5b6b50b20f9f4eb4007d2b173ccb3be472dcd45986195f5"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_21_image_3.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:10aecc5bcee681eb2cdc26f7d3626f56be9ee1da7be351991b103edf33adee4d"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_25_image_9.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:1ba93381d5bee50ac932c1d6cca1dc2a04b44f2656fc25896946015936fadc9a"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_7_image_4.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:8a6aacd613a5d00f82648bc8e21fb4a4e6723409406ece796c62a9721da5286d"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_7_image_9.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:f0eab654e2af5fc92e1db25ef830c927394ee304af0ef052dd427d7874d54294"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-v2-ch30/images/page_9_image_3.png",
+      "role": "figure_asset",
+      "language": "und",
+      "sha256": "sha256:01ca2c5e333cd64c0df7dc4d566b0b83dbaffa9b8641138cdfbe031b02b4dd45"
+    }
+  ],
+  "input_fingerprint": "sha256:dd5a2cc61045f73ccc370c6af5e21d85a1275b0763e56f6d14ffab5f1e4f5f0d",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-v2-ch30/full.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 490,
+    "source_blocks_reviewed": 490,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 979,
+    "scope_lines_reviewed": 979
+  },
+  "candidate_counts": {
+    "unit": 20,
+    "relation": 21,
+    "claim": 20,
+    "unit_approved": 20,
+    "claim_deferred": 20
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-29T01:00:00+08:00",
+    "source_version": "sha256:dd5a2cc61045f73ccc370c6af5e21d85a1275b0763e56f6d14ffab5f1e4f5f0d",
+    "omission_count": 0,
+    "acceptance_boundary": "全文 L1–L979 与图注已读，8 张图版已目视核读；OCR 噪声未逐字校勘；不含外部验证与 claim 写回。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:dc8447e361ed6ae783ef54a8cbf3e5e56abda574443c11ce62c26e34d483c63e",
+    "semantic-units.jsonl": "sha256:85fd56a496f43f811b082b26964a0241bc1c28fd050f7e458eb1b36b46f65d50",
+    "candidate-ledger.jsonl": "sha256:17b8b0df487f295131f4e6f4566683fe198acaeb7d9b7c7d2ee2d464b6484f6d",
+    "summary.md": "sha256:97c6ad10f834fb4b554ce1676ae1ffe74e53b0c23b577111fd23780c4ddb00aa"
+  }
+}

@@ -1,0 +1,2169 @@
+generated: '2026-11-30'
+total: 361
+index:
+- slug: persons/abram-games
+  type: persons
+  name_en: '"Abram Games"'
+  title: '"阿布拉姆·盖姆斯（Abram Games）"'
+  name_original: '"Abram Games"'
+  language_original: und
+- slug: persons/achille-mauzan
+  type: persons
+  name_en: '"Achille Mauzan"'
+  title: '"阿喀琉斯·马泽西（Achille Mauzan）"'
+  name_original: '"Achille Mauzan"'
+  language_original: und
+- slug: persons/aino-aalto
+  type: persons
+  name_en: '"Aino Aalto"'
+  title: '"艾诺·阿尔托（Aino Aalto）"'
+  name_original: '"Aino Aalto"'
+  language_original: und
+- slug: persons/akke-kumlien
+  type: persons
+  name_en: '"Akke Kumlien"'
+  title: '"阿克·科穆丽亚（Akke Kumlien）"'
+  name_original: '"Akke Kumlien"'
+  language_original: und
+- slug: persons/alan-turing
+  type: persons
+  name_en: '"Alan Turing"'
+  title: '"艾伦·图灵（Alan Turing）"'
+  name_original: '"Alan Turing"'
+  language_original: und
+- slug: persons/alexander-rodchenko
+  type: persons
+  name_en: Alexander Rodchenko
+  title: 亚历山大·罗德琴科（Alexander Rodchenko）
+  name_original: Alexander Mikhailovich Rodchenko
+  language_original: ru
+- slug: persons/alexey-brodovitch
+  type: persons
+  name_en: '"Alexey Brodovitch"'
+  title: '"阿列克谢·布罗多维奇（Alexey Brodovitch）"'
+  name_original: '"Alexey Brodovitch"'
+  language_original: und
+- slug: persons/alfred-chatterton
+  type: persons
+  name_en: '"Alfred Chatterton"'
+  title: '"阿尔弗雷德·查特顿（Alfred Chatterton）"'
+  name_original: '"Alfred Chatterton"'
+  language_original: und
+- slug: persons/alvar-aalto
+  type: persons
+  name_en: '"Alvar Aalto"'
+  title: '"阿尔瓦·阿尔托（Alvar Aalto）"'
+  name_original: '"Alvar Aalto"'
+  language_original: und
+- slug: persons/am-cassandre
+  type: persons
+  name_en: A.M. Cassandre
+  title: A.M.卡桑德拉（A.M. Cassandre）
+  name_original: Adolphe Jean-Marie Mouron
+  language_original: fr
+- slug: persons/ananda-coomaraswamy
+  type: persons
+  name_en: '"Ananda Coomaraswamy"'
+  title: '"阿南达·库马拉斯瓦米（Ananda Coomaraswamy）"'
+  name_original: '"Ananda Coomaraswamy"'
+  language_original: und
+- slug: persons/anders-beckman
+  type: persons
+  name_en: '"Anders Beckman"'
+  title: '"安德斯·贝克曼（Anders Beckman）"'
+  name_original: '"Anders Beckman"'
+  language_original: und
+- slug: persons/anthony-fokker
+  type: persons
+  name_en: Anthony Fokker
+  title: 安东尼·福克（Anthony Fokker）
+  name_original: Anton Herman Gerard Fokker
+  language_original: nl
+- slug: persons/antoni-gaudi
+  type: persons
+  name_en: Antoni Gaudí
+  title: 安东尼·高迪（Antoni Gaudí）
+  name_original: Antoni Gaudí i Cornet
+  language_original: ca
+- slug: persons/archimedes
+  type: persons
+  name_en: Archimedes
+  title: 阿基米德（Archimedes）
+  name_original: Archimedes
+  language_original: grc
+- slug: persons/ary-fagundes
+  type: persons
+  name_en: '"Ary Fagundes"'
+  title: '"阿雷·法贡德斯（Ary Fagundes）"'
+  name_original: '"Ary Fagundes"'
+  language_original: und
+- slug: persons/augustus-pugin
+  type: persons
+  name_en: A.W.N. Pugin
+  title: A.W.N.普金（A.W.N. Pugin）
+  name_original: Augustus Welby Northmore Pugin
+  language_original: en
+- slug: persons/aw-boon-haw
+  type: persons
+  name_en: '"Aw Boon Haw"'
+  title: '"胡文虎（Aw Boon Haw）"'
+  name_original: '"Aw Boon Haw"'
+  language_original: und
+- slug: persons/benjamin-franklin
+  type: persons
+  name_en: Benjamin Franklin
+  title: 本杰明·富兰克林（Benjamin Franklin）
+  name_original: Benjamin Franklin
+  language_original: en
+- slug: persons/boris-schatz
+  type: persons
+  name_en: '"Boris Schatz"'
+  title: '"鲍里斯·斯科特兹（Boris Schatz）"'
+  name_original: '"Boris Schatz"'
+  language_original: und
+- slug: persons/bruno-mathsson
+  type: persons
+  name_en: '"Bruno Mathsson"'
+  title: '"布鲁诺·马森（Bruno Mathsson）"'
+  name_original: '"Bruno Mathsson"'
+  language_original: und
+- slug: persons/bruno-taut
+  type: persons
+  name_en: '"Bruno Taut"'
+  title: '"布鲁诺·陶特（Bruno Taut）"'
+  name_original: '"Bruno Taut"'
+  language_original: und
+- slug: persons/cai-lun
+  type: persons
+  name_en: Cai Lun
+  title: 蔡伦（Cai Lun）
+  name_original: Cai Lun
+  language_original: zh
+- slug: persons/cai-yuanpei
+  type: persons
+  name_en: '"Cai Yuanpei"'
+  title: '"蔡元培（Cai Yuanpei）"'
+  name_original: '"Cai Yuanpei"'
+  language_original: und
+- slug: persons/camilo-mori
+  type: persons
+  name_en: '"Camilo Mori"'
+  title: '"卡米洛·莫里（Camilo Mori）"'
+  name_original: '"Camilo Mori"'
+  language_original: und
+- slug: persons/carlo-enrico-rava
+  type: persons
+  name_en: '"Carlo Enrico Rava"'
+  title: '"卡洛·恩里科·拉瓦（Carlo Enrico Rava）"'
+  name_original: '"Carlo Enrico Rava"'
+  language_original: und
+- slug: persons/charles-ashbee
+  type: persons
+  name_en: C. R. Ashbee
+  title: 查尔斯·罗伯特·阿什比（C. R. Ashbee）
+  name_original: Charles Robert Ashbee
+  language_original: en
+- slug: persons/charles-rennie-mackintosh
+  type: persons
+  name_en: Charles Rennie Mackintosh
+  title: 查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）
+  name_original: Charles Rennie Mackintosh
+  language_original: en
+- slug: persons/christopher-dresser
+  type: persons
+  name_en: Christopher Dresser
+  title: 克里斯托弗·德雷瑟（Christopher Dresser）
+  name_original: Christopher Dresser
+  language_original: en
+- slug: persons/clara-porset
+  type: persons
+  name_en: '"Clara Porset"'
+  title: '"克拉拉·波塞特（Clara Porset）"'
+  name_original: '"Clara Porset"'
+  language_original: und
+- slug: persons/conrado-massaguer
+  type: persons
+  name_en: '"Conrado Massaguer"'
+  title: '"康纳德·马萨格尔（Conrado Massaguer）"'
+  name_original: '"Conrado Massaguer"'
+  language_original: und
+- slug: persons/cyrus-the-great
+  type: persons
+  name_en: Cyrus the Great
+  title: 居鲁士大帝（Cyrus the Great）
+  name_original: Cyrus the Great
+  language_original: pe
+- slug: persons/daniel-wilson
+  type: persons
+  name_en: Daniel Wilson
+  title: 丹尼尔·威尔逊（Daniel Wilson）
+  name_original: Daniel Wilson
+  language_original: en
+- slug: persons/diego-rivera
+  type: persons
+  name_en: '"Diego Rivera"'
+  title: '"迭戈·里维拉（Diego Rivera）"'
+  name_original: '"Diego Rivera"'
+  language_original: und
+- slug: persons/donald-deskey
+  type: persons
+  name_en: '"Donald Deskey"'
+  title: '"唐纳德·戴斯凯（Donald Deskey）"'
+  name_original: '"Donald Deskey"'
+  language_original: und
+- slug: persons/e-b-havell
+  type: persons
+  name_en: '"E. B. Havell"'
+  title: '"E. B. 哈弗尔（E. B. Havell）"'
+  name_original: '"E. B. Havell"'
+  language_original: und
+- slug: persons/earnest-elmo-calkins
+  type: persons
+  name_en: '"Earnest Elmo Calkins"'
+  title: '"欧内斯特·埃尔莫·卡尔金斯（Earnest Elmo Calkins）"'
+  name_original: '"Earnest Elmo Calkins"'
+  language_original: und
+- slug: persons/eckart-muthesius
+  type: persons
+  name_en: '"Eckart Muthesius"'
+  title: '"埃卡特·穆特修斯（Eckart Muthesius）"'
+  name_original: '"Eckart Muthesius"'
+  language_original: und
+- slug: persons/eileen-gray
+  type: persons
+  name_en: Eileen Gray
+  title: 艾琳·格雷（Eileen Gray）
+  name_original: Eileen Gray
+  language_original: en
+- slug: persons/el-lissitzky
+  type: persons
+  name_en: El Lissitzky
+  title: 埃尔·利西茨基（El Lissitzky）
+  name_original: Lazar Markovich Lissitzky
+  language_original: ru
+- slug: persons/eric-gill
+  type: persons
+  name_en: Eric Gill
+  title: 埃里克·吉尔（Eric Gill）
+  name_original: Arthur Eric Rowton Gill
+  language_original: en
+- slug: persons/ferdinand-von-zeppelin
+  type: persons
+  name_en: Ferdinand von Zeppelin
+  title: 斐迪南·冯·齐柏林（Ferdinand von Zeppelin）
+  name_original: Ferdinand von Zeppelin
+  language_original: de
+- slug: persons/francisco-diaz-de-leon
+  type: persons
+  name_en: '"Francisco Díaz de León"'
+  title: '"弗朗西斯科·迪亚斯·德·莱昂（Francisco Díaz de León）"'
+  name_original: '"Francisco Díaz de León"'
+  language_original: und
+- slug: persons/frank-lloyd-wright
+  type: persons
+  name_en: Frank Lloyd Wright
+  title: 弗兰克·劳埃德·赖特（Frank Lloyd Wright）
+  name_original: Frank Lloyd Wright
+  language_original: en
+- slug: persons/frank-pick-interwar
+  type: persons
+  name_en: Frank Pick
+  title: 弗兰克·皮克（Frank Pick，伦敦交通）
+  name_original: Frank Pick
+  language_original: en
+- slug: persons/frank-pick
+  type: persons
+  name_en: Frank Pick
+  title: 弗兰克·皮克（Frank Pick）
+  name_original: Frank Pick
+  language_original: en
+- slug: persons/franz-krausz
+  type: persons
+  name_en: '"Franz Krausz"'
+  title: '"弗朗茨·克劳兹（Franz Krausz）"'
+  name_original: '"Franz Krausz"'
+  language_original: und
+- slug: persons/ft-marinetti
+  type: persons
+  name_en: F. T. Marinetti
+  title: 菲利波·托马索·马里内蒂（F. T. Marinetti）
+  name_original: Filippo Tommaso Marinetti
+  language_original: it
+- slug: persons/fukuzawa-yukichi
+  type: persons
+  name_en: Fukuzawa Yukichi
+  title: 福泽谕吉（Fukuzawa Yukichi）
+  name_original: Fukuzawa Yukichi
+  language_original: ja
+- slug: persons/gabriel-fernandez-ledesma
+  type: persons
+  name_en: '"Gabriel Fernández Ledesma"'
+  title: '"加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma）"'
+  name_original: '"Gabriel Fernández Ledesma"'
+  language_original: und
+- slug: persons/george-eastman
+  type: persons
+  name_en: George Eastman
+  title: 乔治·伊士曼（George Eastman）
+  name_original: George Eastman
+  language_original: en
+- slug: persons/george-stephenson
+  type: persons
+  name_en: George Stephenson
+  title: 乔治·史蒂芬孙（George Stephenson）
+  name_original: George Stephenson
+  language_original: en
+- slug: persons/getulio-vargas
+  type: persons
+  name_en: '"Getúlio Vargas"'
+  title: '"热图利奥·瓦加斯（Getúlio Vargas）"'
+  name_original: '"Getúlio Vargas"'
+  language_original: und
+- slug: persons/gregor-paulsson
+  type: persons
+  name_en: '"Gregor Paulsson"'
+  title: '"格雷戈尔·波尔森（Gregor Paulsson）"'
+  name_original: '"Gregor Paulsson"'
+  language_original: und
+- slug: persons/gregori-warchavchik
+  type: persons
+  name_en: '"Gregori Warchavchik"'
+  title: '"格雷戈里·沃彻维奇克（Gregori Warchavchik）"'
+  name_original: '"Gregori Warchavchik"'
+  language_original: und
+- slug: persons/gustav-stickley
+  type: persons
+  name_en: Gustav Stickley
+  title: 古斯塔夫·斯蒂克利（Gustav Stickley）
+  name_original: Gustav Stickley
+  language_original: en
+- slug: persons/h-v-meyerowitz
+  type: persons
+  name_en: '"H. V. Meyerowitz"'
+  title: '"H. V. 迈耶罗维茨（H. V. Meyerowitz）"'
+  name_original: '"H. V. Meyerowitz"'
+  language_original: und
+- slug: persons/hang-zhiying
+  type: persons
+  name_en: '"Hang Zhiying"'
+  title: '"杭樨英（Hang Zhiying）"'
+  name_original: '"Hang Zhiying"'
+  language_original: und
+- slug: persons/harley-earl
+  type: persons
+  name_en: '"Harley Earl"'
+  title: '"哈里·厄尔（Harley Earl）"'
+  name_original: '"Harley Earl"'
+  language_original: und
+- slug: persons/henry-beck
+  type: persons
+  name_en: Henry Beck
+  title: 亨利·贝克（Henry Beck）
+  name_original: Henry Charles Beck
+  language_original: en
+- slug: persons/henry-cole
+  type: persons
+  name_en: Henry Cole
+  title: 亨利·科尔（Henry Cole）
+  name_original: Henry Cole
+  language_original: en
+- slug: persons/henry-dreyfuss
+  type: persons
+  name_en: '"Henry Dreyfuss"'
+  title: '"亨利·德雷夫斯（Henry Dreyfuss）"'
+  name_original: '"Henry Dreyfuss"'
+  language_original: und
+- slug: persons/henry-ford
+  type: persons
+  name_en: Henry Ford
+  title: 亨利·福特（Henry Ford）
+  name_original: Henry Ford
+  language_original: en
+- slug: persons/herbert-bayer
+  type: persons
+  name_en: Herbert Bayer
+  title: 赫伯特·拜耳（Herbert Bayer）
+  name_original: Herbert Bayer
+  language_original: de
+- slug: persons/herbert-hoover
+  type: persons
+  name_en: '"Herbert Hoover"'
+  title: '"赫伯特·胡佛（Herbert Hoover）"'
+  name_original: '"Herbert Hoover"'
+  language_original: und
+- slug: persons/ibn-muqla
+  type: persons
+  name_en: Ibn Muqla
+  title: 伊本·穆格莱（Ibn Muqla）
+  name_original: Ibn Muqla
+  language_original: ar
+- slug: persons/ihap-hulusi-gorey
+  type: persons
+  name_en: '"Ihap Hulusi Gorey"'
+  title: '"伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）"'
+  name_original: '"Ihap Hulusi Gorey"'
+  language_original: und
+- slug: persons/j-e-h-macdonald
+  type: persons
+  name_en: '"J.E.H. MacDonald"'
+  title: '"J.E.H.麦克唐纳（J.E.H. MacDonald）"'
+  name_original: '"J.E.H. MacDonald"'
+  language_original: und
+- slug: persons/jacques-emile-ruhlmann
+  type: persons
+  name_en: Jacques-Émile Ruhlmann
+  title: 雅克-埃米尔·鲁尔曼（Jacques-Émile Ruhlmann）
+  name_original: Jacques-Émile Ruhlmann
+  language_original: fr
+- slug: persons/james-northfield
+  type: persons
+  name_en: '"James Northfield"'
+  title: '"詹姆斯·诺斯菲尔德（James Northfield）"'
+  name_original: '"James Northfield"'
+  language_original: und
+- slug: persons/james-watt
+  type: persons
+  name_en: James Watt
+  title: 詹姆斯·瓦特（James Watt）
+  name_original: James Watt
+  language_original: en
+- slug: persons/jamshetji-tata
+  type: persons
+  name_en: '"Jamshetji Tata"'
+  title: '"贾姆谢特吉·塔塔（Jamshetji Tata）"'
+  name_original: '"Jamshetji Tata"'
+  language_original: und
+- slug: persons/jan-tschichold
+  type: persons
+  name_en: Jan Tschichold
+  title: 扬·奇肖尔德（Jan Tschichold）
+  name_original: Jan Tschichold
+  language_original: de
+- slug: persons/jean-marie-gauvreau
+  type: persons
+  name_en: '"Jean-Marie Gauvreau"'
+  title: '"让-马利·高夫雷（Jean-Marie Gauvreau）"'
+  name_original: '"Jean-Marie Gauvreau"'
+  language_original: und
+- slug: persons/johann-gutenberg
+  type: persons
+  name_en: Johann Gutenberg
+  title: 约翰·古腾堡（Johann Gutenberg）
+  name_original: Johann Gutenberg
+  language_original: de
+- slug: persons/john-lockwood-kipling
+  type: persons
+  name_en: John Lockwood Kipling
+  title: 约翰·洛克伍德·吉卜林（John Lockwood Kipling）
+  name_original: John Lockwood Kipling
+  language_original: en
+- slug: persons/john-ruskin
+  type: persons
+  name_en: John Ruskin
+  title: 约翰·拉斯金（John Ruskin）
+  name_original: John Ruskin
+  language_original: en
+- slug: persons/jose-guadalupe-posada
+  type: persons
+  name_en: José Guadalupe Posada
+  title: 何塞·瓜达卢佩·波萨达（José Guadalupe Posada）
+  name_original: José Guadalupe Posada
+  language_original: es
+- slug: persons/josiah-wedgwood
+  type: persons
+  name_en: Josiah Wedgwood
+  title: 约书亚·威治伍德（Josiah Wedgwood）
+  name_original: Josiah Wedgwood
+  language_original: en
+- slug: persons/jules-cheret
+  type: persons
+  name_en: Jules Chéret
+  title: 朱尔斯·谢雷特（Jules Chéret）
+  name_original: Jules Chéret
+  language_original: fr
+- slug: persons/jurgensen-thomsen
+  type: persons
+  name_en: Jurgensen Thomsen
+  title: 克里斯蒂安·托姆森（Jurgensen Thomsen）
+  name_original: Jurgensen Thomsen
+  language_original: da
+- slug: persons/kaare-klint
+  type: persons
+  name_en: '"Kaare Klint"'
+  title: '"卡雷·克林特（Kaare Klint）"'
+  name_original: '"Kaare Klint"'
+  language_original: und
+- slug: persons/karel-teige
+  type: persons
+  name_en: '"Karel Teige"'
+  title: '"卡雷尔·泰格（Karel Teige）"'
+  name_original: '"Karel Teige"'
+  language_original: und
+- slug: persons/kazimir-malevich
+  type: persons
+  name_en: Kazimir Malevich
+  title: 卡齐米尔·马列维奇（Kazimir Malevich）
+  name_original: Kazimir Severinovich Malevich
+  language_original: ru
+- slug: persons/king-vajiravudh
+  type: persons
+  name_en: '"King Vajiravudh"'
+  title: '"拉玛六世（King Vajiravudh）"'
+  name_original: '"King Vajiravudh"'
+  language_original: und
+- slug: persons/ladislav-sutnar
+  type: persons
+  name_en: '"Ladislav Sutnar"'
+  title: '"拉迪斯拉夫·苏特纳尔（Ladislav Sutnar）"'
+  name_original: '"Ladislav Sutnar"'
+  language_original: und
+- slug: persons/lajos-kassak
+  type: persons
+  name_en: '"Lajos Kassak"'
+  title: '"拉霍斯·卡萨克（Lajos Kassak）"'
+  name_original: '"Lajos Kassak"'
+  language_original: und
+- slug: persons/lars-magnus-ericsson
+  type: persons
+  name_en: Lars Magnus Ericsson
+  title: 拉斯·马格努斯·爱立信（Lars Magnus Ericsson）
+  name_original: Lars Magnus Ericsson
+  language_original: sv
+- slug: persons/laszlo-moholy-nagy
+  type: persons
+  name_en: László Moholy-Nagy
+  title: 拉兹洛·莫霍利-纳吉（László Moholy-Nagy）
+  name_original: László Moholy-Nagy
+  language_original: hu
+- slug: persons/lazaro-cardenas
+  type: persons
+  name_en: '"Lázaro Cárdenas"'
+  title: '"拉扎罗·卡德纳斯（Lázaro Cárdenas）"'
+  name_original: '"Lázaro Cárdenas"'
+  language_original: und
+- slug: persons/le-corbusier
+  type: persons
+  name_en: Le Corbusier
+  title: 勒·柯布西耶（Le Corbusier）
+  name_original: Charles-Édouard Jeanneret
+  language_original: fr
+- slug: persons/leonardo-da-vinci
+  type: persons
+  name_en: Leonardo da Vinci
+  title: 李奥纳多·达·芬奇（Leonardo da Vinci）
+  name_original: Leonardo da Vinci
+  language_original: it
+- slug: persons/li-yu
+  type: persons
+  name_en: Li Yu
+  title: 李渔（Li Yu）
+  name_original: Li Yu
+  language_original: zh
+- slug: persons/lord-kitchener
+  type: persons
+  name_en: Lord Kitchener
+  title: 基奇纳勋爵（Lord Kitchener）
+  name_original: Horatio Herbert Kitchener
+  language_original: en
+- slug: persons/louis-hubert-lyautey
+  type: persons
+  name_en: '"Louis-Hubert Lyautey"'
+  title: '"路易-于贝尔·利奥泰（Louis-Hubert Lyautey）"'
+  name_original: '"Louis-Hubert Lyautey"'
+  language_original: und
+- slug: persons/louis-leakey
+  type: persons
+  name_en: Louis Leakey
+  title: 路易斯·利基（Louis Leakey）
+  name_original: Louis Leakey
+  language_original: en
+- slug: persons/lu-xun
+  type: persons
+  name_en: '"Lu Xun"'
+  title: '"鲁迅（Lu Xun）"'
+  name_original: '"Lu Xun"'
+  language_original: und
+- slug: persons/lucien-henry
+  type: persons
+  name_en: Lucien Henry
+  title: 吕西安·亨利（Lucien Henry）
+  name_original: Lucien Henry
+  language_original: fr
+- slug: persons/marcel-duchamp
+  type: persons
+  name_en: Marcel Duchamp
+  title: 马塞尔·杜尚（Marcel Duchamp）
+  name_original: Marcel Duchamp
+  language_original: fr
+- slug: persons/margaret-trowell
+  type: persons
+  name_en: '"Margaret Trowell"'
+  title: '"玛格丽特·特罗韦尔（Margaret Trowell）"'
+  name_original: '"Margaret Trowell"'
+  language_original: und
+- slug: persons/maria-montessori
+  type: persons
+  name_en: Maria Montessori
+  title: 玛丽亚·蒙台梭利（Maria Montessori）
+  name_original: Maria Montessori
+  language_original: it
+- slug: persons/matsuda-gonroku
+  type: persons
+  name_en: '"Matsuda Gonroku"'
+  title: '"松田权六（Matsuda Gonroku）"'
+  name_original: '"Matsuda Gonroku"'
+  language_original: und
+- slug: persons/michael-thonet
+  type: persons
+  name_en: Michael Thonet
+  title: 迈克尔·索耐特（Michael Thonet）
+  name_original: Michael Thonet
+  language_original: de
+- slug: persons/mohandas-gandhi
+  type: persons
+  name_en: '"Mohandas Gandhi"'
+  title: '"莫罕达斯·甘地（Mohandas Gandhi）"'
+  name_original: '"Mohandas Gandhi"'
+  language_original: und
+- slug: persons/mustafa-kemal-ataturk
+  type: persons
+  name_en: '"Mustafa Kemal Ataturk"'
+  title: '"穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）"'
+  name_original: '"Mustafa Kemal Ataturk"'
+  language_original: und
+- slug: persons/nikolaus-pevsner
+  type: persons
+  name_en: Nikolaus Pevsner
+  title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  name_original: Nikolaus Pevsner
+  language_original: de
+- slug: persons/norman-bel-geddes
+  type: persons
+  name_en: '"Norman Bel Geddes"'
+  title: '"诺曼·贝尔·盖迪斯（Norman Bel Geddes）"'
+  name_original: '"Norman Bel Geddes"'
+  language_original: und
+- slug: persons/oswald-de-andrade
+  type: persons
+  name_en: '"Oswald de Andrade"'
+  title: '"奥斯瓦尔德·德·安德拉德（Oswald de Andrade）"'
+  name_original: '"Oswald de Andrade"'
+  language_original: und
+- slug: persons/otto-neurath
+  type: persons
+  name_en: '"Otto Neurath"'
+  title: '"奥托·纽拉特（Otto Neurath）"'
+  name_original: '"Otto Neurath"'
+  language_original: und
+- slug: persons/owen-jones
+  type: persons
+  name_en: Owen Jones
+  title: 欧文·琼斯（Owen Jones）
+  name_original: Owen Jones
+  language_original: en
+- slug: persons/pablo-picasso
+  type: persons
+  name_en: Pablo Picasso
+  title: 巴勃罗·毕加索（Pablo Picasso）
+  name_original: Pablo Picasso
+  language_original: es
+- slug: persons/paul-frankl
+  type: persons
+  name_en: '"Paul Frankl"'
+  title: '"保罗·弗兰克尔（Paul Frankl）"'
+  name_original: '"Paul Frankl"'
+  language_original: und
+- slug: persons/paul-rand
+  type: persons
+  name_en: '"Paul Rand"'
+  title: '"保罗·兰德（Paul Rand）"'
+  name_original: '"Paul Rand"'
+  language_original: und
+- slug: persons/pedro-aguirre-cerda
+  type: persons
+  name_en: '"Pedro Aguirre Cerda"'
+  title: '"佩德罗·阿吉雷尔·塞尔达（Pedro Aguirre Cerda）"'
+  name_original: '"Pedro Aguirre Cerda"'
+  language_original: und
+- slug: persons/peter-behrens
+  type: persons
+  name_en: Peter Behrens
+  title: 彼得·贝伦斯（Peter Behrens）
+  name_original: Peter Behrens
+  language_original: de
+- slug: persons/poul-henningsen
+  type: persons
+  name_en: '"Poul Henningsen"'
+  title: '"波尔·亨明森（Poul Henningsen）"'
+  name_original: '"Poul Henningsen"'
+  language_original: und
+- slug: persons/prosper-ricard
+  type: persons
+  name_en: '"Prosper Ricard"'
+  title: '"普洛斯珀·里卡德（Prosper Ricard）"'
+  name_original: '"Prosper Ricard"'
+  language_original: und
+- slug: persons/raja-ravi-varma
+  type: persons
+  name_en: Raja Ravi Varma
+  title: 拉亚·拉维·瓦尔玛（Raja Ravi Varma）
+  name_original: Raja Ravi Varma
+  language_original: ml
+- slug: persons/raymond-loewy
+  type: persons
+  name_en: '"Raymond Loewy"'
+  title: '"雷蒙德·罗维（Raymond Loewy）"'
+  name_original: '"Raymond Loewy"'
+  language_original: und
+- slug: persons/russel-wright
+  type: persons
+  name_en: '"Russel Wright"'
+  title: '"拉塞尔·赖特（Russel Wright）"'
+  name_original: '"Russel Wright"'
+  language_original: und
+- slug: persons/sen-no-rikyu
+  type: persons
+  name_en: Sen no Rikyu
+  title: 千利休（Sen no Rikyu）
+  name_original: Sen no Rikyu
+  language_original: ja
+- slug: persons/stephane-mallarme
+  type: persons
+  name_en: Stéphane Mallarmé
+  title: 斯特凡·马拉美（Stéphane Mallarmé）
+  name_original: Stéphane Mallarmé
+  language_original: fr
+- slug: persons/tarsila-do-amaral
+  type: persons
+  name_en: '"Tarsila do Amaral"'
+  title: '"塔西拉·杜·阿马拉尔（Tarsila do Amaral）"'
+  name_original: '"Tarsila do Amaral"'
+  language_original: und
+- slug: persons/thomas-edison
+  type: persons
+  name_en: Thomas Alva Edison
+  title: 托马斯·阿尔瓦·爱迪生（Thomas Alva Edison）
+  name_original: Thomas Alva Edison
+  language_original: en
+- slug: persons/toivo-vikstedt
+  type: persons
+  name_en: '"Toivo Vikstedt"'
+  title: '"托伊沃·维克斯特（Toivo Vikstedt）"'
+  name_original: '"Toivo Vikstedt"'
+  language_original: und
+- slug: persons/victor-horta
+  type: persons
+  name_en: Victor Horta
+  title: 维克多·霍塔（Victor Horta）
+  name_original: Victor Horta
+  language_original: fr
+- slug: persons/vladimir-mayakovsky
+  type: persons
+  name_en: Vladimir Mayakovsky
+  title: 弗拉基米尔·马雅可夫斯基（Vladimir Mayakovsky）
+  name_original: Vladimir Vladimirovich Mayakovsky
+  language_original: ru
+- slug: persons/walter-dorwin-teague
+  type: persons
+  name_en: '"Walter Dorwin Teague"'
+  title: '"沃尔特·多温·提格（Walter Dorwin Teague）"'
+  name_original: '"Walter Dorwin Teague"'
+  language_original: und
+- slug: persons/walter-gropius
+  type: persons
+  name_en: Walter Gropius
+  title: 沃尔特·格罗皮乌斯（Walter Gropius）
+  name_original: Walter Gropius
+  language_original: de
+- slug: persons/wilhelm-kage
+  type: persons
+  name_en: '"Wilhelm Kage"'
+  title: '"威廉·科格（Wilhelm Kåge）"'
+  name_original: '"Wilhelm Kage"'
+  language_original: und
+- slug: persons/william-cornelius-van-horne
+  type: persons
+  name_en: William Cornelius Van Horne
+  title: 威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne）
+  name_original: William Cornelius Van Horne
+  language_original: en
+- slug: persons/william-morris
+  type: persons
+  name_en: William Morris
+  title: 威廉·莫里斯（William Morris）
+  name_original: William Morris
+  language_original: en
+- slug: persons/william-playfair
+  type: persons
+  name_en: William Playfair
+  title: 威廉·普莱费尔（William Playfair）
+  name_original: William Playfair
+  language_original: en
+- slug: persons/wladyslaw-strzeminski
+  type: persons
+  name_en: '"Wladyslaw Strzeminski"'
+  title: '"瓦迪斯瓦夫·斯特雷明斯基（Wladyslaw Strzeminski）"'
+  name_original: '"Wladyslaw Strzeminski"'
+  language_original: und
+- slug: persons/yanagi-s-etsu
+  type: persons
+  name_en: '"Yanagi Sōetsu"'
+  title: '"柳宗悦（Yanagi Sōetsu）"'
+  name_original: '"Yanagi Sōetsu"'
+  language_original: und
+- slug: persons/yoshino-shinji
+  type: persons
+  name_en: '"Yoshino Shinji"'
+  title: '"吉野信次（Yoshino Shinji）"'
+  name_original: '"Yoshino Shinji"'
+  language_original: und
+- slug: persons/zheng-mantuo
+  type: persons
+  name_en: '"Zheng Mantuo"'
+  title: '"郑曼陀（Zheng Mantuo）"'
+  name_original: '"Zheng Mantuo"'
+  language_original: und
+- slug: terms/agitprop
+  type: terms
+  name_en: Agitprop
+  title: 鼓动宣传（Agitprop）
+  name_original: ''
+  language_original: ''
+- slug: terms/art-deco
+  type: terms
+  name_en: Art Deco
+  title: 装饰艺术风格（Art Deco）
+  name_original: ''
+  language_original: ''
+- slug: terms/arts-and-crafts
+  type: terms
+  name_en: Arts and Crafts
+  title: 艺术与手工艺（Arts and Crafts）
+  name_original: ''
+  language_original: ''
+- slug: terms/avant-garde
+  type: terms
+  name_en: Avant-Garde
+  title: 先锋派（Avant-Garde）
+  name_original: ''
+  language_original: ''
+- slug: terms/banausoi
+  type: terms
+  name_en: banausoi
+  title: 手工艺人（banausoi）
+  name_original: ''
+  language_original: ''
+- slug: terms/bijutsu
+  type: terms
+  name_en: Bijutsu
+  title: 美术（Bijutsu）
+  name_original: ''
+  language_original: ''
+- slug: terms/cuneiform
+  type: terms
+  name_en: Cuneiform
+  title: 楔形文字（Cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/damascus-steel
+  type: terms
+  name_en: Damascus Steel
+  title: 大马士革钢（Damascus Steel）
+  name_original: ''
+  language_original: ''
+- slug: terms/de-industrialization
+  type: terms
+  name_en: De-industrialization
+  title: 去工业化（De-industrialization）
+  name_original: ''
+  language_original: ''
+- slug: terms/design
+  type: terms
+  name_en: Design
+  title: 设计（Design）
+  name_original: ''
+  language_original: ''
+- slug: terms/disegno
+  type: terms
+  name_en: Disegno
+  title: 素描（Disegno）
+  name_original: ''
+  language_original: ''
+- slug: terms/fitness-for-purpose
+  type: terms
+  name_en: Fitness for Purpose
+  title: 适用性（Fitness for Purpose）
+  name_original: ''
+  language_original: ''
+- slug: terms/gothic
+  type: terms
+  name_en: Gothic
+  title: 哥特式（Gothic）
+  name_original: ''
+  language_original: ''
+- slug: terms/homo-habilis
+  type: terms
+  name_en: Homo habilis
+  title: 能人（Homo habilis）
+  name_original: ''
+  language_original: ''
+- slug: terms/homo-sapiens
+  type: terms
+  name_en: Homo sapiens
+  title: 智人（Homo sapiens）
+  name_original: ''
+  language_original: ''
+- slug: terms/import-substitution
+  type: terms
+  name_en: '"Import Substitution"'
+  title: '"进口替代（Import Substitution）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/industrial-revolution
+  type: terms
+  name_en: Industrial Revolution
+  title: 工业革命（Industrial Revolution）
+  name_original: ''
+  language_original: ''
+- slug: terms/jugendstil
+  type: terms
+  name_en: Jugendstil
+  title: 青年风格（Jugendstil）
+  name_original: ''
+  language_original: ''
+- slug: terms/khadi
+  type: terms
+  name_en: '"Khadi"'
+  title: '"印度土布（Khadi）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/kufic
+  type: terms
+  name_en: Kufic
+  title: 库法体（Kufic）
+  name_original: ''
+  language_original: ''
+- slug: terms/kunstgewerbe
+  type: terms
+  name_en: Kunstgewerbe
+  title: 实用艺术（Kunstgewerbe）
+  name_original: ''
+  language_original: ''
+- slug: terms/made-in-canada-movement
+  type: terms
+  name_en: '"Made in Canada Movement"'
+  title: '"加拿大制造运动（Made in Canada Movement）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/mingei
+  type: terms
+  name_en: '"Mingei"'
+  title: '"民艺（Mingei）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/mission-style
+  type: terms
+  name_en: Mission Style
+  title: 布道风格（Mission Style）
+  name_original: ''
+  language_original: ''
+- slug: terms/movable-type-printing
+  type: terms
+  name_en: Movable Type Printing
+  title: 活字印刷（Movable Type Printing）
+  name_original: ''
+  language_original: ''
+- slug: terms/new-typography-term
+  type: terms
+  name_en: New Typography
+  title: 新版式（New Typography，术语）
+  name_original: ''
+  language_original: ''
+- slug: terms/operations-research
+  type: terms
+  name_en: '"Operations Research"'
+  title: '"运筹学（Operations Research）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/ornament-grammar
+  type: terms
+  name_en: Grammar of Ornament
+  title: 装饰规则（Grammar of Ornament）
+  name_original: ''
+  language_original: ''
+- slug: terms/papyrus
+  type: terms
+  name_en: Papyrus
+  title: 纸莎草纸（Papyrus）
+  name_original: ''
+  language_original: ''
+- slug: terms/parole-in-liberta
+  type: terms
+  name_en: Parole in Libertà
+  title: 自由词（Parole in Libertà）
+  name_original: ''
+  language_original: ''
+- slug: terms/peripheral-capitalism
+  type: terms
+  name_en: '"Peripheral Capitalism"'
+  title: '"外围资本主义（Peripheral Capitalism）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/prehistory
+  type: terms
+  name_en: Prehistory
+  title: 史前（Prehistory）
+  name_original: ''
+  language_original: ''
+- slug: terms/propaganda
+  type: terms
+  name_en: Propaganda
+  title: 宣传（Propaganda）
+  name_original: ''
+  language_original: ''
+- slug: terms/quipu
+  type: terms
+  name_en: Quipu
+  title: 结绳记事（Quipu）
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-alphabet
+  type: terms
+  name_en: Roman Alphabet
+  title: 罗马字母（Roman Alphabet）
+  name_original: ''
+  language_original: ''
+- slug: terms/rondo-cubism
+  type: terms
+  name_en: '"Rondo-Cubism"'
+  title: '"回旋立体主义（Rondo-Cubism）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/scientific-management
+  type: terms
+  name_en: Scientific Management
+  title: 科学管理（Scientific Management）
+  name_original: ''
+  language_original: ''
+- slug: terms/statism
+  type: terms
+  name_en: '"Statism"'
+  title: '"国家主义（Statism）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/whiplash-line
+  type: terms
+  name_en: Whiplash Line
+  title: 鞭形线（Whiplash Line）
+  name_original: ''
+  language_original: ''
+- slug: terms/white-australia-policy
+  type: terms
+  name_en: White Australia Policy
+  title: 白人澳大利亚政策（White Australia Policy）
+  name_original: ''
+  language_original: ''
+- slug: terms/yuefenpai
+  type: terms
+  name_en: '"Yuefenpai"'
+  title: '"月份牌（Yuefenpai）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/acceptera-manifesto
+  type: publications
+  name_en: '"Acceptera Manifesto"'
+  title: '"《接受》宣言（Acceptera Manifesto）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/african-arts-and-crafts
+  type: publications
+  name_en: '"African Arts and Crafts"'
+  title: '"《非洲艺术与手工艺：在学校的发展》（African Arts and Crafts）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/all-quiet-on-the-western-front
+  type: publications
+  name_en: All Quiet on the Western Front
+  title: 《西线无战事》（All Quiet on the Western Front）
+  name_original: ''
+  language_original: ''
+- slug: publications/bantu-world
+  type: publications
+  name_en: '"Bantu World"'
+  title: '"《班图世界》（Bantu World）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/blok
+  type: publications
+  name_en: '"Blok"'
+  title: '"《方块》（Blok）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/book-of-ingenious-devices
+  type: publications
+  name_en: Book of Ingenious Devices
+  title: 《精巧装置之书》（Book of Ingenious Devices）
+  name_original: ''
+  language_original: ''
+- slug: publications/contimporanul
+  type: publications
+  name_en: '"Contimporanul"'
+  title: '"《现代》（Contimporanul）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/das-plakat
+  type: publications
+  name_en: Das Plakat
+  title: 《海报》杂志（Das Plakat）
+  name_original: ''
+  language_original: ''
+- slug: publications/diamond-sutra
+  type: publications
+  name_en: Diamond Sutra
+  title: 《金刚经》（Diamond Sutra）
+  name_original: ''
+  language_original: ''
+- slug: publications/dianshizhai-pictorial
+  type: publications
+  name_en: Dianshizhai Pictorial
+  title: 《点石斋画报》（Dianshizhai Pictorial）
+  name_original: ''
+  language_original: ''
+- slug: publications/die-neue-typographie
+  type: publications
+  name_en: Die Neue Typographie
+  title: 《新版式》（Die Neue Typographie）
+  name_original: ''
+  language_original: ''
+- slug: publications/enquiry-into-industrial-art
+  type: publications
+  name_en: An Enquiry into Industrial Art in England
+  title: 《英格兰工业艺术调查》（An Enquiry into Industrial Art in England）
+  name_original: ''
+  language_original: ''
+- slug: publications/general-history-of-new-spain
+  type: publications
+  name_en: General History of New Spain
+  title: 《新西班牙风物通志》（General History of New Spain）
+  name_original: ''
+  language_original: ''
+- slug: publications/grammar-of-ornament
+  type: publications
+  name_en: The Grammar of Ornament
+  title: 《装饰法则》（The Grammar of Ornament）
+  name_original: ''
+  language_original: ''
+- slug: publications/heros-mechanics
+  type: publications
+  name_en: Hero's Mechanics
+  title: 希罗《力学》（Hero's Mechanics）
+  name_original: ''
+  language_original: ''
+- slug: publications/journal-of-indian-art-and-industry
+  type: publications
+  name_en: Journal of Indian Art and Industry
+  title: 《印度艺术与工业周刊》（Journal of Indian Art and Industry）
+  name_original: ''
+  language_original: ''
+- slug: publications/jugend
+  type: publications
+  name_en: Jugend
+  title: 《青年》杂志（Jugend）
+  name_original: ''
+  language_original: ''
+- slug: publications/k-gei-shid
+  type: publications
+  name_en: '"Kōgei Shidō"'
+  title: '"《工业艺术指南》（Kōgei Shidō）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/kao-gong-ji
+  type: publications
+  name_en: Kao Gong Ji
+  title: 《考工记》（Kao Gong Ji）
+  name_original: ''
+  language_original: ''
+- slug: publications/klaxon-magazine
+  type: publications
+  name_en: '"Klaxon"'
+  title: '"《号角》杂志（Klaxon）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/lef
+  type: publications
+  name_en: LEF
+  title: 《左派艺术》（LEF）
+  name_original: ''
+  language_original: ''
+- slug: publications/liangyou-pictorial
+  type: publications
+  name_en: '"Liangyou Pictorial"'
+  title: '"《良友画报》（Liangyou Pictorial）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/life-magazine
+  type: publications
+  name_en: '"Life"'
+  title: '"《生活》杂志（Life）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/magasin-pittoresque
+  type: publications
+  name_en: Magasin Pittoresque
+  title: 《如画杂志》（Magasin Pittoresque）
+  name_original: ''
+  language_original: ''
+- slug: publications/more-beautiful-everyday-goods
+  type: publications
+  name_en: '"More Beautiful Everyday Goods"'
+  title: '"《更美好的日用物品》（More Beautiful Everyday Goods）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/news-from-nowhere
+  type: publications
+  name_en: News from Nowhere
+  title: 《乌有乡消息》（News from Nowhere）
+  name_original: ''
+  language_original: ''
+- slug: publications/nippon
+  type: publications
+  name_en: '"Nippon"'
+  title: '"《日本》杂志（Nippon）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/nos-interieurs-de-demain
+  type: publications
+  name_en: '"Nos Interieurs de Demain"'
+  title: '"《未来室内》（Nos Intérieurs de Demain）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/nuestra-inferioridad-economica
+  type: publications
+  name_en: '"Nuestra Inferioridad Economica"'
+  title: '"《我们的经济劣势，其原因及其后果》（Nuestra Inferioridad Económica）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/nuremberg-chronicle
+  type: publications
+  name_en: Nuremberg Chronicle
+  title: 《纽伦堡纪事》（Nuremberg Chronicle）
+  name_original: ''
+  language_original: ''
+- slug: publications/picture-post
+  type: publications
+  name_en: '"Picture Post"'
+  title: '"《图片邮报》（Picture Post）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/picturesque-canada
+  type: publications
+  name_en: Picturesque Canada
+  title: 《风景如画的加拿大》（Picturesque Canada）
+  name_original: ''
+  language_original: ''
+- slug: publications/shenbao
+  type: publications
+  name_en: Shenbao
+  title: 《申报》（Shenbao）
+  name_original: ''
+  language_original: ''
+- slug: publications/signal
+  type: publications
+  name_en: '"Signal"'
+  title: '"《信号》杂志（Signal）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/social-magazine
+  type: publications
+  name_en: '"Social"'
+  title: '"《社交》杂志（Social）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/stones-of-venice
+  type: publications
+  name_en: The Stones of Venice
+  title: 《威尼斯之石》（The Stones of Venice）
+  name_original: ''
+  language_original: ''
+- slug: publications/the-bulletin
+  type: publications
+  name_en: The Bulletin
+  title: 《公报》（The Bulletin）
+  name_original: ''
+  language_original: ''
+- slug: publications/the-craftsman
+  type: publications
+  name_en: The Craftsman
+  title: 《手工艺者》杂志（The Craftsman）
+  name_original: ''
+  language_original: ''
+- slug: publications/the-indian-craftsman
+  type: publications
+  name_en: '"The Indian Craftsman"'
+  title: '"《印度工匠》（The Indian Craftsman）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/the-new-hebrew-typography
+  type: publications
+  name_en: '"The New Hebrew Typography"'
+  title: '"《新的希伯来印刷》（The New Hebrew Typography）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/the-transformations-of-man
+  type: publications
+  name_en: The Transformations of Man
+  title: 《人类进化过程》（The Transformations of Man）
+  name_original: ''
+  language_original: ''
+- slug: publications/un-coup-de-des
+  type: publications
+  name_en: Un coup de dés
+  title: 《骰子一掷，不会改变偶然》（Un coup de dés）
+  name_original: ''
+  language_original: ''
+- slug: publications/ver-sacrum
+  type: publications
+  name_en: Ver Sacrum
+  title: 《圣春》杂志（Ver Sacrum）
+  name_original: ''
+  language_original: ''
+- slug: publications/vers-une-architecture
+  type: publications
+  name_en: Vers une architecture
+  title: 《走向新建筑》（Vers une architecture）
+  name_original: ''
+  language_original: ''
+- slug: publications/wealth-of-nations
+  type: publications
+  name_en: The Wealth of Nations
+  title: 《国富论》（The Wealth of Nations）
+  name_original: ''
+  language_original: ''
+- slug: publications/zenit
+  type: publications
+  name_en: '"Zenit"'
+  title: '"《顶点》（Zenit）"'
+  name_original: ''
+  language_original: ''
+- slug: works/abeceda-1926
+  type: works
+  name_en: '"Abeceda 1926"'
+  title: '"《字母表》（Abeceda, 1926）"'
+  name_original: ''
+  language_original: ''
+- slug: works/acheulean-hand-axe
+  type: works
+  name_en: Acheulean Hand Axe
+  title: 阿舍利手斧（Acheulean Hand Axe）
+  name_original: ''
+  language_original: ''
+- slug: works/aeolipile
+  type: works
+  name_en: Aeolipile
+  title: 汽转球（Aeolipile）
+  name_original: ''
+  language_original: ''
+- slug: works/agit-porcelain
+  type: works
+  name_en: Agit-Porcelain
+  title: 宣传瓷器（Agit-Porcelain）
+  name_original: ''
+  language_original: ''
+- slug: works/al-jazari-water-clock
+  type: works
+  name_en: Al-Jazari's Water Clock
+  title: 艾尔·加扎利水钟（Al-Jazari's Water Clock）
+  name_original: ''
+  language_original: ''
+- slug: works/american-modern-dinnerware
+  type: works
+  name_en: '"American Modern Dinnerware"'
+  title: '"美国现代餐具（American Modern Dinnerware）"'
+  name_original: ''
+  language_original: ''
+- slug: works/asante-gold-weights
+  type: works
+  name_en: Asante Gold Weights
+  title: 阿桑特金码（Asante Gold Weights）
+  name_original: ''
+  language_original: ''
+- slug: works/asia-express
+  type: works
+  name_en: '"Asia Express"'
+  title: '"亚洲号特快列车（Asia Express）"'
+  name_original: ''
+  language_original: ''
+- slug: works/b-29-superfortress
+  type: works
+  name_en: '"B-29 Superfortress"'
+  title: '"B-29超级堡垒轰炸机（B-29 Superfortress）"'
+  name_original: ''
+  language_original: ''
+- slug: works/banania-poster
+  type: works
+  name_en: '"Banania Poster"'
+  title: '"巴纳尼亚海报（Banania Poster）"'
+  name_original: ''
+  language_original: ''
+- slug: works/bkf-chair
+  type: works
+  name_en: '"BKF Chair"'
+  title: '"BKF椅（BKF Chair）"'
+  name_original: ''
+  language_original: ''
+- slug: works/blue-lily-tableware
+  type: works
+  name_en: '"Blue Lily Tableware"'
+  title: '"蓝色百合餐具（Blue Lily Tableware）"'
+  name_original: ''
+  language_original: ''
+- slug: works/bombardier-b-7-snowmobile
+  type: works
+  name_en: '"Bombardier B-7 Snowmobile"'
+  title: '"庞巴迪B-7雪地车（Bombardier B-7 Snowmobile）"'
+  name_original: ''
+  language_original: ''
+- slug: works/boomerang
+  type: works
+  name_en: Boomerang
+  title: 回飞镖（Boomerang）
+  name_original: ''
+  language_original: ''
+- slug: works/brownie-camera
+  type: works
+  name_en: Brownie Camera
+  title: 布朗尼相机（Brownie Camera）
+  name_original: ''
+  language_original: ''
+- slug: works/cassone
+  type: works
+  name_en: Cassone
+  title: 卡索奈长箱（Cassone）
+  name_original: ''
+  language_original: ''
+- slug: works/chair-no-14
+  type: works
+  name_en: Chair No. 14
+  title: 第14号椅（Chair No. 14）
+  name_original: ''
+  language_original: ''
+- slug: works/chaka-cotton-label
+  type: works
+  name_en: '"Chaka Cotton Label"'
+  title: '"查卡棉花包标签（Chaka Cotton Label）"'
+  name_original: ''
+  language_original: ''
+- slug: works/charkha
+  type: works
+  name_en: '"Charkha"'
+  title: '"纱车（Charkha）"'
+  name_original: ''
+  language_original: ''
+- slug: works/chrysler-airflow
+  type: works
+  name_en: '"Chrysler Airflow"'
+  title: '"克莱斯勒“气流”汽车（Chrysler Airflow）"'
+  name_original: ''
+  language_original: ''
+- slug: works/double-decker-third-class-carriage
+  type: works
+  name_en: Double-Decker Third-Class Carriage
+  title: 双层三等车厢（Double-Decker Third-Class Carriage）
+  name_original: ''
+  language_original: ''
+- slug: works/douglas-dc-3
+  type: works
+  name_en: '"Douglas DC-3"'
+  title: '"道格拉斯 DC-3（Douglas DC-3）"'
+  name_original: ''
+  language_original: ''
+- slug: works/dragonfly-lamp
+  type: works
+  name_en: Dragonfly Lamp
+  title: 蜻蜓灯（Dragonfly Lamp）
+  name_original: ''
+  language_original: ''
+- slug: works/dresser-electroplated-tea-set
+  type: works
+  name_en: Dresser Electroplated Tea Set
+  title: 德雷瑟电镀茶具（Dresser Electroplated Tea Set）
+  name_original: ''
+  language_original: ''
+- slug: works/eva-chair
+  type: works
+  name_en: '"Eva Chair"'
+  title: '"伊娃椅（Eva Chair）"'
+  name_original: ''
+  language_original: ''
+- slug: works/falck-coffee-urn
+  type: works
+  name_en: '"Falck Coffee Urn"'
+  title: '"法尔克咖啡壶（Falck Coffee Urn）"'
+  name_original: ''
+  language_original: ''
+- slug: works/frankfurt-kitchen
+  type: works
+  name_en: Frankfurt Kitchen
+  title: 法兰克福厨房（Frankfurt Kitchen）
+  name_original: ''
+  language_original: ''
+- slug: works/furphy-water-cart
+  type: works
+  name_en: Furphy Water Cart
+  title: 弗菲水车（Furphy Water Cart）
+  name_original: ''
+  language_original: ''
+- slug: works/gill-sans
+  type: works
+  name_en: Gill Sans
+  title: Gill Sans 字体（Gill Sans）
+  name_original: ''
+  language_original: ''
+- slug: works/henry-cole-tea-service
+  type: works
+  name_en: Henry Cole's Tea Service
+  title: 科尔茶具（Henry Cole's Tea Service）
+  name_original: ''
+  language_original: ''
+- slug: works/holmgaard-bow
+  type: works
+  name_en: Holmgaard Bow
+  title: 候姆皋弓（Holmgaard Bow）
+  name_original: ''
+  language_original: ''
+- slug: works/igbo-ukwu-bronzes
+  type: works
+  name_en: Igbo-Ukwu Bronzes
+  title: 伊博乌科渥青铜器（Igbo-Ukwu Bronzes）
+  name_original: ''
+  language_original: ''
+- slug: works/islamic-metal-pen-box
+  type: works
+  name_en: Islamic Metal Pen Box
+  title: 伊斯兰金属笔盒（Islamic Metal Pen Box）
+  name_original: ''
+  language_original: ''
+- slug: works/iznik-bowl
+  type: works
+  name_en: Iznik Bowl
+  title: 伊兹尼克瓷碗（Iznik Bowl）
+  name_original: ''
+  language_original: ''
+- slug: works/japanese-sword
+  type: works
+  name_en: Japanese Sword
+  title: 日本刀（Japanese Sword）
+  name_original: ''
+  language_original: ''
+- slug: works/jinrikisha
+  type: works
+  name_en: Jinrikisha
+  title: 人力车（Jinrikisha）
+  name_original: ''
+  language_original: ''
+- slug: works/jomon-pottery-vessel
+  type: works
+  name_en: Jomon Pottery Vessel
+  title: 绳文陶罐（Jomon Pottery Vessel）
+  name_original: ''
+  language_original: ''
+- slug: works/kali-cigarette-calendar
+  type: works
+  name_en: '"Kali Cigarette Calendar"'
+  title: '"卡莉香烟月份牌（Kali Cigarette Calendar）"'
+  name_original: ''
+  language_original: ''
+- slug: works/klint-deck-chair
+  type: works
+  name_en: '"Klint Deck Chair"'
+  title: '"克林特甲板椅（Klint Deck Chair）"'
+  name_original: ''
+  language_original: ''
+- slug: works/klismos
+  type: works
+  name_en: Klismos
+  title: 克里斯莫斯椅（Klismos）
+  name_original: ''
+  language_original: ''
+- slug: works/kulup-rakisi-label
+  type: works
+  name_en: '"Kulup Rakisi Label"'
+  title: '"拉克俱乐部标签（Kulup Rakısı Label）"'
+  name_original: ''
+  language_original: ''
+- slug: works/les-demoiselles-davignon
+  type: works
+  name_en: Les Demoiselles d'Avignon
+  title: 《亚维农少女》（Les Demoiselles d'Avignon）
+  name_original: ''
+  language_original: ''
+- slug: works/london-underground-map
+  type: works
+  name_en: London Underground Map
+  title: 伦敦地铁示意图（London Underground Map）
+  name_original: ''
+  language_original: ''
+- slug: works/luterma-bentwood-chair-1900
+  type: works
+  name_en: '"Luterma Bentwood Chair 1900"'
+  title: '"鲁特马弯木椅（Luterma Bentwood Chair, 1900）"'
+  name_original: ''
+  language_original: ''
+- slug: works/mark-i-tank
+  type: works
+  name_en: Mark I Tank
+  title: 马克I型坦克（Mark I Tank）
+  name_original: ''
+  language_original: ''
+- slug: works/mitsubishi-a6m-zero
+  type: works
+  name_en: '"Mitsubishi A6M Zero"'
+  title: '"零式战斗机（Mitsubishi A6M Zero）"'
+  name_original: ''
+  language_original: ''
+- slug: works/model-t
+  type: works
+  name_en: Model T
+  title: T型车（Model T）
+  name_original: ''
+  language_original: ''
+- slug: works/namiki-lacquer-fountain-pen
+  type: works
+  name_en: '"Namiki Lacquer Fountain Pen"'
+  title: '"并木漆艺钢笔（Namiki Lacquer Fountain Pen）"'
+  name_original: ''
+  language_original: ''
+- slug: works/nargile
+  type: works
+  name_en: Nargile
+  title: 纳尔吉尔水烟管（Nargile）
+  name_original: ''
+  language_original: ''
+- slug: works/oldowan-chopper
+  type: works
+  name_en: Oldowan Chopper
+  title: 奥杜韦砍斫器（Oldowan Chopper）
+  name_original: ''
+  language_original: ''
+- slug: works/ph-lamp
+  type: works
+  name_en: '"PH Lamp"'
+  title: '"PH灯具（PH Lamp）"'
+  name_original: ''
+  language_original: ''
+- slug: works/portland-vase
+  type: works
+  name_en: Portland Vase
+  title: 波特兰花瓶（Portland Vase）
+  name_original: ''
+  language_original: ''
+- slug: works/qipao
+  type: works
+  name_en: '"Qipao"'
+  title: '"旗袍（Qipao）"'
+  name_original: ''
+  language_original: ''
+- slug: works/radiola-r52
+  type: works
+  name_en: '"Radiola R52"'
+  title: '"“瑞第欧拉”R52收音机（Radiola R52）"'
+  name_original: ''
+  language_original: ''
+- slug: works/railway-type
+  type: works
+  name_en: Railway Type
+  title: 铁路体（Railway Type）
+  name_original: ''
+  language_original: ''
+- slug: works/rickshaw
+  type: works
+  name_en: '"Rickshaw"'
+  title: '"人力车（Rickshaw）"'
+  name_original: ''
+  language_original: ''
+- slug: works/rocket-locomotive
+  type: works
+  name_en: Rocket
+  title: 火箭号机车（Rocket）
+  name_original: ''
+  language_original: ''
+- slug: works/rover-safety-bicycle
+  type: works
+  name_en: Rover Safety Bicycle
+  title: 安全漫游者自行车（Rover Safety Bicycle）
+  name_original: ''
+  language_original: ''
+- slug: works/second-national-socialist-youth-day-poster
+  type: works
+  name_en: '"Second National Socialist Youth Day Poster"'
+  title: '"《第二届国家社会主义青年日》海报（Second National Socialist Youth Day Poster）"'
+  name_original: ''
+  language_original: ''
+- slug: works/shark-commode
+  type: works
+  name_en: Shark Commode
+  title: 鲨鱼五斗橱（Shark Commode）
+  name_original: ''
+  language_original: ''
+- slug: works/spear-bearer
+  type: works
+  name_en: Spear Bearer
+  title: 执矛人（Spear Bearer）
+  name_original: ''
+  language_original: ''
+- slug: works/spinning-jenny
+  type: works
+  name_en: Spinning Jenny
+  title: 珍妮纺纱机（Spinning Jenny）
+  name_original: ''
+  language_original: ''
+- slug: works/ss-normandie
+  type: works
+  name_en: SS Normandie
+  title: 诺曼底号（SS Normandie）
+  name_original: ''
+  language_original: ''
+- slug: works/sumerian-cylinder-seal
+  type: works
+  name_en: Sumerian Cylinder Seal
+  title: 苏美尔圆柱印章（Sumerian Cylinder Seal）
+  name_original: ''
+  language_original: ''
+- slug: works/sun-stone
+  type: works
+  name_en: Sun Stone
+  title: 太阳石（Sun Stone）
+  name_original: ''
+  language_original: ''
+- slug: works/sussex-chair
+  type: works
+  name_en: Sussex Chair
+  title: 萨塞克斯椅（Sussex Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/tatra-77-1934
+  type: works
+  name_en: '"Tatra 77 1934"'
+  title: '"塔特拉77（Tatra 77, 1934）"'
+  name_original: ''
+  language_original: ''
+- slug: works/terracotta-army
+  type: works
+  name_en: Terracotta Army
+  title: 兵马俑（Terracotta Army）
+  name_original: ''
+  language_original: ''
+- slug: works/the-flying-camel
+  type: works
+  name_en: '"The Flying Camel"'
+  title: '"“飞行中的骆驼”标志（The Flying Camel）"'
+  name_original: ''
+  language_original: ''
+- slug: works/throne-of-dagobert-i
+  type: works
+  name_en: Throne of Dagobert I
+  title: 达戈贝特一世王座（Throne of Dagobert I）
+  name_original: ''
+  language_original: ''
+- slug: works/tutankhamun-throne
+  type: works
+  name_en: Tutankhamun's Throne
+  title: 图坦卡蒙王座（Tutankhamun's Throne）
+  name_original: ''
+  language_original: ''
+- slug: works/verrocchio-bronze-lamp
+  type: works
+  name_en: Verrocchio's Bronze Lamp
+  title: 韦罗基奥铜灯台（Verrocchio's Bronze Lamp）
+  name_original: ''
+  language_original: ''
+- slug: works/wassily-chair
+  type: works
+  name_en: Wassily Chair
+  title: 瓦西里椅（Wassily Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/wayang
+  type: works
+  name_en: Wayang
+  title: 哇扬皮影（Wayang）
+  name_original: ''
+  language_original: ''
+- slug: works/willys-jeep
+  type: works
+  name_en: '"Willys Jeep"'
+  title: '"威利斯吉普车（Willys Jeep）"'
+  name_original: ''
+  language_original: ''
+- slug: works/workers-club
+  type: works
+  name_en: Workers' Club
+  title: 工人俱乐部（Workers' Club）
+  name_original: ''
+  language_original: ''
+- slug: works/works-of-geoffrey-chaucer
+  type: works
+  name_en: The Works of Geoffrey Chaucer
+  title: 《乔叟作品集》（The Works of Geoffrey Chaucer）
+  name_original: ''
+  language_original: ''
+- slug: works/writing-ball
+  type: works
+  name_en: Writing Ball
+  title: 写作球（Writing Ball）
+  name_original: ''
+  language_original: ''
+- slug: works/zeppelin
+  type: works
+  name_en: Zeppelin
+  title: 齐柏林飞艇（Zeppelin）
+  name_original: ''
+  language_original: ''
+- slug: institutions/achimota-college
+  type: institutions
+  name_en: '"Achimota College"'
+  title: '"阿奇莫塔学院（Achimota College）"'
+  name_original: '"Achimota College"'
+  language_original: ''
+- slug: institutions/aeg
+  type: institutions
+  name_en: AEG
+  title: 德国通用电力公司（AEG）
+  name_original: AEG
+  language_original: ''
+- slug: institutions/arabia
+  type: institutions
+  name_en: '"Arabia"'
+  title: '"阿拉伯公司（Arabia）"'
+  name_original: '"Arabia"'
+  language_original: ''
+- slug: institutions/artek
+  type: institutions
+  name_en: '"Artek"'
+  title: '"阿尔泰克（Artek）"'
+  name_original: '"Artek"'
+  language_original: ''
+- slug: institutions/arts-and-crafts-exhibition-society
+  type: institutions
+  name_en: Arts and Crafts Exhibition Society
+  title: 艺术与手工艺展览协会（Arts and Crafts Exhibition Society）
+  name_original: Arts and Crafts Exhibition Society
+  language_original: ''
+- slug: institutions/audac
+  type: institutions
+  name_en: '"American Union of Decorative Artists and Craftsmen"'
+  title: '"美国装饰艺术与手工艺者联合会（AUDAC）"'
+  name_original: '"American Union of Decorative Artists and Craftsmen"'
+  language_original: ''
+- slug: institutions/austrian-werkbund
+  type: institutions
+  name_en: '"Austrian Werkbund"'
+  title: '"奥地利制造联盟（Austrian Werkbund）"'
+  name_original: '"Austrian Werkbund"'
+  language_original: ''
+- slug: institutions/bata-shoe-works
+  type: institutions
+  name_en: '"Bata Shoe Works"'
+  title: '"巴塔鞋业（Bata Shoe Works）"'
+  name_original: '"Bata Shoe Works"'
+  language_original: ''
+- slug: institutions/bauhaus
+  type: institutions
+  name_en: Bauhaus
+  title: 包豪斯（Bauhaus）
+  name_original: Bauhaus
+  language_original: ''
+- slug: institutions/benin-guilds
+  type: institutions
+  name_en: Benin Guilds
+  title: 贝宁行会（Benin Guilds）
+  name_original: Benin Guilds
+  language_original: ''
+- slug: institutions/bezalel-school-of-arts-and-crafts
+  type: institutions
+  name_en: '"Bezalel School of Arts and Crafts"'
+  title: '"贝扎雷艺术与手工艺学校（Bezalel School of Arts and Crafts）"'
+  name_original: '"Bezalel School of Arts and Crafts"'
+  language_original: ''
+- slug: institutions/byzantine-church
+  type: institutions
+  name_en: Byzantine Church
+  title: 拜占庭教会（Byzantine Church）
+  name_original: Byzantine Church
+  language_original: ''
+- slug: institutions/cabaret-voltaire
+  type: institutions
+  name_en: Cabaret Voltaire
+  title: 伏尔泰酒馆（Cabaret Voltaire）
+  name_original: Cabaret Voltaire
+  language_original: ''
+- slug: institutions/canadian-handicrafts-guild
+  type: institutions
+  name_en: '"Canadian Handicrafts Guild"'
+  title: '"加拿大手工艺品行会（Canadian Handicrafts Guild）"'
+  name_original: '"Canadian Handicrafts Guild"'
+  language_original: ''
+- slug: institutions/canadian-pacific-railway
+  type: institutions
+  name_en: Canadian Pacific Railway
+  title: 加拿大太平洋铁路公司（Canadian Pacific Railway）
+  name_original: Canadian Pacific Railway
+  language_original: ''
+- slug: institutions/commercial-press
+  type: institutions
+  name_en: '"Commercial Press"'
+  title: '"商务印书馆（Commercial Press）"'
+  name_original: '"Commercial Press"'
+  language_original: ''
+- slug: institutions/committee-on-public-information
+  type: institutions
+  name_en: Committee on Public Information
+  title: 公共信息委员会（Committee on Public Information）
+  name_original: Committee on Public Information
+  language_original: ''
+- slug: institutions/corfo
+  type: institutions
+  name_en: '"CORFO"'
+  title: '"智利经济发展局（CORFO）"'
+  name_original: '"CORFO"'
+  language_original: ''
+- slug: institutions/craft-guilds
+  type: institutions
+  name_en: Craft Guilds
+  title: 手工业行会（Craft Guilds）
+  name_original: Craft Guilds
+  language_original: ''
+- slug: institutions/cranbrook-academy-of-art
+  type: institutions
+  name_en: '"Cranbrook Academy of Art"'
+  title: '"克兰布鲁克艺术学院（Cranbrook Academy of Art）"'
+  name_original: '"Cranbrook Academy of Art"'
+  language_original: ''
+- slug: institutions/design-and-industries-association
+  type: institutions
+  name_en: Design and Industries Association
+  title: 工业设计协会（Design and Industries Association）
+  name_original: Design and Industries Association
+  language_original: ''
+- slug: institutions/deutscher-werkbund
+  type: institutions
+  name_en: Deutscher Werkbund
+  title: 德意志制造联盟（Deutscher Werkbund）
+  name_original: Deutscher Werkbund
+  language_original: ''
+- slug: institutions/ecole-du-meuble
+  type: institutions
+  name_en: '"Ecole du Meuble"'
+  title: '"魁北克家具学院（École du Meuble）"'
+  name_original: '"Ecole du Meuble"'
+  language_original: ''
+- slug: institutions/empire-marketing-board
+  type: institutions
+  name_en: Empire Marketing Board
+  title: 帝国营销管理局（Empire Marketing Board）
+  name_original: Empire Marketing Board
+  language_original: ''
+- slug: institutions/escuela-de-artes-y-oficios
+  type: institutions
+  name_en: '"Escuela de Artes y Oficios"'
+  title: '"艺术与贸易学院（Escuela de Artes y Oficios）"'
+  name_original: '"Escuela de Artes y Oficios"'
+  language_original: ''
+- slug: institutions/fuzhou-naval-school
+  type: institutions
+  name_en: Fuzhou Naval School
+  title: 福州船政学堂（Fuzhou Naval School）
+  name_original: Fuzhou Naval School
+  language_original: ''
+- slug: institutions/gebruder-thonet
+  type: institutions
+  name_en: Gebrüder Thonet
+  title: 格布鲁德·索耐特公司（Gebrüder Thonet）
+  name_original: Gebrüder Thonet
+  language_original: ''
+- slug: institutions/gobelins-manufactory
+  type: institutions
+  name_en: Gobelins Manufactory
+  title: 哥白林厂（Gobelins Manufactory）
+  name_original: Gobelins Manufactory
+  language_original: ''
+- slug: institutions/government-school-of-design
+  type: institutions
+  name_en: Government School of Design
+  title: 设计学校（Government School of Design）
+  name_original: Government School of Design
+  language_original: ''
+- slug: institutions/imperial-kilns
+  type: institutions
+  name_en: Imperial Kilns
+  title: 官窑（Imperial Kilns）
+  name_original: Imperial Kilns
+  language_original: ''
+- slug: institutions/industrial-arts-research-institute
+  type: institutions
+  name_en: '"Industrial Arts Research Institute"'
+  title: '"工业艺术研究所（Industrial Arts Research Institute）"'
+  name_original: '"Industrial Arts Research Institute"'
+  language_original: ''
+- slug: institutions/krakow-workshops
+  type: institutions
+  name_en: '"Krakow Workshops"'
+  title: '"克拉科夫工作坊（Krakow Workshops）"'
+  name_original: '"Krakow Workshops"'
+  language_original: ''
+- slug: institutions/madras-department-of-industries
+  type: institutions
+  name_en: '"Madras Department of Industries"'
+  title: '"马德拉斯工业部（Madras Department of Industries）"'
+  name_original: '"Madras Department of Industries"'
+  language_original: ''
+- slug: institutions/makerere-college
+  type: institutions
+  name_en: '"Makerere College"'
+  title: '"马凯雷雷学院（Makerere College）"'
+  name_original: '"Makerere College"'
+  language_original: ''
+- slug: institutions/massey-harris
+  type: institutions
+  name_en: Massey-Harris
+  title: 梅西-哈里斯公司（Massey-Harris）
+  name_original: Massey-Harris
+  language_original: ''
+- slug: institutions/morris-and-co
+  type: institutions
+  name_en: Morris & Co.
+  title: 莫里斯公司（Morris & Co.）
+  name_original: Morris & Co.
+  language_original: ''
+- slug: institutions/museum-of-modern-art
+  type: institutions
+  name_en: '"Museum of Modern Art"'
+  title: '"现代艺术博物馆（Museum of Modern Art）"'
+  name_original: '"Museum of Modern Art"'
+  language_original: ''
+- slug: institutions/new-bauhaus-chicago
+  type: institutions
+  name_en: '"New Bauhaus"'
+  title: '"新包豪斯（New Bauhaus / School of Design, Chicago）"'
+  name_original: '"New Bauhaus"'
+  language_original: ''
+- slug: institutions/norwegian-society-of-crafts-and-design
+  type: institutions
+  name_en: '"Norwegian Society of Crafts and Design"'
+  title: '"挪威工艺与设计协会（Norwegian Society of Crafts and Design）"'
+  name_original: '"Norwegian Society of Crafts and Design"'
+  language_original: ''
+- slug: institutions/office-of-scientific-research-and-development
+  type: institutions
+  name_en: '"Office of Scientific Research and Development"'
+  title: '"科学研究与发展局（Office of Scientific Research and Development）"'
+  name_original: '"Office of Scientific Research and Development"'
+  language_original: ''
+- slug: institutions/oriental-carpet-company
+  type: institutions
+  name_en: Oriental Carpet Company
+  title: 东方织毯公司（Oriental Carpet Company）
+  name_original: Oriental Carpet Company
+  language_original: ''
+- slug: institutions/schneider-et-cie
+  type: institutions
+  name_en: Schneider et Cie
+  title: 施耐德公司（Schneider et Cie）
+  name_original: Schneider et Cie
+  language_original: ''
+- slug: institutions/serampore-mission-press
+  type: institutions
+  name_en: Serampore Mission Press
+  title: 赛兰普传教出版社（Serampore Mission Press）
+  name_original: Serampore Mission Press
+  language_original: ''
+- slug: institutions/siam-school-of-arts-and-crafts
+  type: institutions
+  name_en: '"Siam School of Arts and Crafts"'
+  title: '"暹罗艺术与手工艺学校（Siam School of Arts and Crafts）"'
+  name_original: '"Siam School of Arts and Crafts"'
+  language_original: ''
+- slug: institutions/sir-jj-school-of-art-and-industry
+  type: institutions
+  name_en: Sir J. J. School of Art and Industry
+  title: 吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）
+  name_original: Sir J. J. School of Art and Industry
+  language_original: ''
+- slug: institutions/societe-des-artistes-decorateurs
+  type: institutions
+  name_en: Société des Artistes Décorateurs
+  title: 艺术家-装饰家协会（SAD）
+  name_original: Société des Artistes Décorateurs
+  language_original: ''
+- slug: institutions/society-of-arts
+  type: institutions
+  name_en: Society of Arts
+  title: 英国艺术协会（Society of Arts）
+  name_original: Society of Arts
+  language_original: ''
+- slug: institutions/sumerbank
+  type: institutions
+  name_en: '"Sumerbank"'
+  title: '"苏美尔银行（Sümerbank）"'
+  name_original: '"Sumerbank"'
+  language_original: ''
+- slug: institutions/sumerian-temple
+  type: institutions
+  name_en: Sumerian Temple
+  title: 苏美尔神庙（Sumerian Temple）
+  name_original: Sumerian Temple
+  language_original: ''
+- slug: institutions/svaz-ceskoslovenskeho-dila
+  type: institutions
+  name_en: '"Svaz Ceskoslovenskeho Dila"'
+  title: '"捷克斯洛伐克工艺美术协会（Svaz Ceskoslovenskeho Dila）"'
+  name_original: '"Svaz Ceskoslovenskeho Dila"'
+  language_original: ''
+- slug: institutions/swedish-society-of-craft-and-design
+  type: institutions
+  name_en: '"Swedish Society of Craft and Design"'
+  title: '"瑞典手工艺与设计协会（Swedish Society of Craft and Design）"'
+  name_original: '"Swedish Society of Craft and Design"'
+  language_original: ''
+- slug: institutions/taller-de-grafica-popular
+  type: institutions
+  name_en: '"Taller de Gráfica Popular"'
+  title: '"大众图形工作室（Taller de Gráfica Popular）"'
+  name_original: '"Taller de Gráfica Popular"'
+  language_original: ''
+- slug: institutions/tata-iron-and-steel-company
+  type: institutions
+  name_en: '"Tata Iron and Steel Company"'
+  title: '"塔塔钢铁公司（Tata Iron and Steel Company）"'
+  name_original: '"Tata Iron and Steel Company"'
+  language_original: ''
+- slug: institutions/tiffany-studios
+  type: institutions
+  name_en: Tiffany Studios
+  title: 蒂芙尼工作室（Tiffany Studios）
+  name_original: Tiffany Studios
+  language_original: ''
+- slug: institutions/vickers-sons-and-company
+  type: institutions
+  name_en: Vickers, Sons & Company
+  title: 维克斯父子公司（Vickers, Sons & Company）
+  name_original: Vickers, Sons & Company
+  language_original: ''
+- slug: institutions/vitebsk-art-institute
+  type: institutions
+  name_en: Vitebsk Art Institute
+  title: 维特伯斯克艺术学院（Vitebsk Art Institute）
+  name_original: Vitebsk Art Institute
+  language_original: ''
+- slug: institutions/vkhutemas
+  type: institutions
+  name_en: Vkhutemas
+  title: 莫斯科高等艺术暨技术学院（Vkhutemas）
+  name_original: Vkhutemas
+  language_original: ''
+- slug: institutions/wiener-werkstatte
+  type: institutions
+  name_en: Wiener Werkstätte
+  title: 维也纳工作室（Wiener Werkstätte）
+  name_original: Wiener Werkstätte
+  language_original: ''
